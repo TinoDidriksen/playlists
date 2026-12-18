@@ -5,7 +5,7 @@
 	<key>Major Version</key><integer>1</integer>
 	<key>Minor Version</key><integer>1</integer>
 	<key>Application Version</key><string>12.13.12.3</string>
-	<key>Date</key><date>2026-12-16T21:10:34Z</date>
+	<key>Date</key><date>2026-12-18T00:52:17Z</date>
 	<key>Features</key><integer>5</integer>
 	<key>Show Content Ratings</key><true/>
 	<key>Library Persistent ID</key><string>B0FD39992206DAB6</string>
@@ -1625,7 +1625,7 @@
 			<key>Track Number</key><integer>3</integer>
 			<key>Year</key><integer>2002</integer>
 			<key>Date Modified</key><date>2026-06-10T11:29:32Z</date>
-			<key>Date Added</key><date>2016-04-26T10:29:13Z</date>
+			<key>Date Added</key><date>2016-04-26T09:29:13Z</date>
 			<key>Bit Rate</key><integer>1411</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>32</integer>
@@ -1940,8 +1940,8 @@
 			<key>Track Number</key><integer>15</integer>
 			<key>Track Count</key><integer>15</integer>
 			<key>Year</key><integer>2025</integer>
-			<key>Date Modified</key><date>2025-11-14T13:26:41Z</date>
-			<key>Date Added</key><date>2025-11-14T13:26:41Z</date>
+			<key>Date Modified</key><date>2025-11-14T12:26:41Z</date>
+			<key>Date Added</key><date>2025-11-14T12:26:41Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -3189,15 +3189,15 @@
 		<key>JkHaA7cy</key>
 		<dict>
 			<key>Track ID</key><integer>JkHaA7cy</integer>
-			<key>Size</key><integer>5167525</integer>
+			<key>Size</key><integer>5198190</integer>
 			<key>Total Time</key><integer>136963</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>15</integer>
 			<key>Track Count</key><integer>18</integer>
 			<key>Year</key><integer>2012</integer>
-			<key>Date Modified</key><date>2020-03-18T17:39:37Z</date>
-			<key>Date Added</key><date>2020-03-18T17:39:37Z</date>
+			<key>Date Modified</key><date>2020-03-18T16:39:37Z</date>
+			<key>Date Added</key><date>2020-03-18T16:39:37Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>24</integer>
@@ -4660,15 +4660,15 @@
 		<key>4fV02FDl</key>
 		<dict>
 			<key>Track ID</key><integer>4fV02FDl</integer>
-			<key>Size</key><integer>9264816</integer>
-			<key>Total Time</key><integer>246026</integer>
+			<key>Size</key><integer>9264483</integer>
+			<key>Total Time</key><integer>246027</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>29</integer>
 			<key>Track Count</key><integer>38</integer>
 			<key>Year</key><integer>2022</integer>
-			<key>Date Modified</key><date>2022-09-05T13:01:43Z</date>
-			<key>Date Added</key><date>2022-09-05T13:01:43Z</date>
+			<key>Date Modified</key><date>2022-09-05T12:01:43Z</date>
+			<key>Date Added</key><date>2022-09-05T12:01:43Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -4804,15 +4804,15 @@
 		<key>FLswj2YB</key>
 		<dict>
 			<key>Track ID</key><integer>FLswj2YB</integer>
-			<key>Size</key><integer>6585463</integer>
+			<key>Size</key><integer>6585548</integer>
 			<key>Total Time</key><integer>175573</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>15</integer>
 			<key>Track Count</key><integer>38</integer>
 			<key>Year</key><integer>2022</integer>
-			<key>Date Modified</key><date>2022-09-05T13:01:43Z</date>
-			<key>Date Added</key><date>2022-09-05T13:01:43Z</date>
+			<key>Date Modified</key><date>2022-09-05T12:01:43Z</date>
+			<key>Date Added</key><date>2022-09-05T12:01:43Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>21</integer>
@@ -4878,15 +4878,15 @@
 		<key>eNm3Y2RG</key>
 		<dict>
 			<key>Track ID</key><integer>eNm3Y2RG</integer>
-			<key>Size</key><integer>7445605</integer>
+			<key>Size</key><integer>7445541</integer>
 			<key>Total Time</key><integer>200293</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>38</integer>
 			<key>Year</key><integer>2022</integer>
-			<key>Date Modified</key><date>2022-09-05T13:01:43Z</date>
-			<key>Date Added</key><date>2022-09-05T13:01:43Z</date>
+			<key>Date Modified</key><date>2022-09-05T12:01:43Z</date>
+			<key>Date Added</key><date>2022-09-05T12:01:43Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -5409,14 +5409,14 @@
 		<dict>
 			<key>Track ID</key><integer>eJzqBxH1</integer>
 			<key>Size</key><integer>8809481</integer>
-			<key>Total Time</key><integer>232353</integer>
+			<key>Total Time</key><integer>232354</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>2</integer>
 			<key>Track Count</key><integer>31</integer>
 			<key>Year</key><integer>2016</integer>
-			<key>Date Modified</key><date>2022-05-01T15:19:06Z</date>
-			<key>Date Added</key><date>2022-05-01T15:19:06Z</date>
+			<key>Date Modified</key><date>2022-05-01T14:19:06Z</date>
+			<key>Date Added</key><date>2022-05-01T14:19:06Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -5724,14 +5724,14 @@
 		<dict>
 			<key>Track ID</key><integer>hw1sciHu</integer>
 			<key>Size</key><integer>5734488</integer>
-			<key>Total Time</key><integer>154581</integer>
+			<key>Total Time</key><integer>154582</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>18</integer>
 			<key>Track Count</key><integer>31</integer>
 			<key>Year</key><integer>2016</integer>
-			<key>Date Modified</key><date>2022-05-01T15:19:06Z</date>
-			<key>Date Added</key><date>2022-05-01T15:19:06Z</date>
+			<key>Date Modified</key><date>2022-05-01T14:19:06Z</date>
+			<key>Date Added</key><date>2022-05-01T14:19:06Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>18</integer>
@@ -6573,8 +6573,8 @@
 			<key>Total Time</key><integer>190040</integer>
 			<key>Track Number</key><integer>18</integer>
 			<key>Year</key><integer>2012</integer>
-			<key>Date Modified</key><date>2018-01-12T23:30:32Z</date>
-			<key>Date Added</key><date>2018-01-12T22:22:45Z</date>
+			<key>Date Modified</key><date>2018-01-12T22:30:32Z</date>
+			<key>Date Added</key><date>2018-01-12T21:22:45Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
@@ -6766,8 +6766,8 @@
 			<key>Total Time</key><integer>160391</integer>
 			<key>Track Number</key><integer>15</integer>
 			<key>Year</key><integer>2012</integer>
-			<key>Date Modified</key><date>2018-01-12T23:30:30Z</date>
-			<key>Date Added</key><date>2018-01-12T23:22:45Z</date>
+			<key>Date Modified</key><date>2018-01-12T22:30:30Z</date>
+			<key>Date Added</key><date>2018-01-12T22:22:45Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
@@ -7224,14 +7224,14 @@
 			<key>Track Number</key><integer>2</integer>
 			<key>Year</key><integer>2014</integer>
 			<key>Date Modified</key><date>2026-06-08T01:02:38Z</date>
-			<key>Date Added</key><date>2018-01-12T23:22:45Z</date>
+			<key>Date Added</key><date>2018-01-12T22:22:45Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>34</integer>
 			<key>Play Date</key><integer>3880197740</integer>
 			<key>Play Date UTC</key><date>2026-12-15T15:42:20Z</date>
 			<key>Skip Count</key><integer>1</integer>
-			<key>Skip Date</key><date>2020-01-24T14:54:37Z</date>
+			<key>Skip Date</key><date>2020-01-24T13:54:37Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Artwork Count</key><integer>1</integer>
@@ -7282,7 +7282,7 @@
 			<key>Track Number</key><integer>3</integer>
 			<key>Year</key><integer>2014</integer>
 			<key>Date Modified</key><date>2018-01-12T22:29:44Z</date>
-			<key>Date Added</key><date>2018-01-12T23:22:45Z</date>
+			<key>Date Added</key><date>2018-01-12T22:22:45Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>24</integer>
@@ -9637,8 +9637,8 @@
 			<key>Total Time</key><integer>142184</integer>
 			<key>Track Number</key><integer>5</integer>
 			<key>Year</key><integer>2011</integer>
-			<key>Date Modified</key><date>2019-11-01T17:23:14Z</date>
-			<key>Date Added</key><date>2017-10-12T00:31:38Z</date>
+			<key>Date Modified</key><date>2026-12-18T00:51:47Z</date>
+			<key>Date Added</key><date>2017-10-11T23:31:38Z</date>
 			<key>Bit Rate</key><integer>284</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>30</integer>
@@ -10067,12 +10067,12 @@
 		<key>xXSmqxYG</key>
 		<dict>
 			<key>Track ID</key><integer>xXSmqxYG</integer>
-			<key>Size</key><integer>10171266</integer>
+			<key>Size</key><integer>10170341</integer>
 			<key>Total Time</key><integer>277394</integer>
 			<key>Track Number</key><integer>3</integer>
 			<key>Year</key><integer>2011</integer>
-			<key>Date Modified</key><date>2019-11-01T17:23:31Z</date>
-			<key>Date Added</key><date>2017-10-12T00:31:38Z</date>
+			<key>Date Modified</key><date>2026-12-18T00:51:47Z</date>
+			<key>Date Added</key><date>2017-10-11T23:31:38Z</date>
 			<key>Bit Rate</key><integer>282</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>35</integer>
@@ -10096,19 +10096,19 @@
 		<key>Mcs8wa6N</key>
 		<dict>
 			<key>Track ID</key><integer>Mcs8wa6N</integer>
-			<key>Size</key><integer>6095709</integer>
+			<key>Size</key><integer>6094683</integer>
 			<key>Total Time</key><integer>185443</integer>
 			<key>Track Number</key><integer>8</integer>
 			<key>Year</key><integer>2011</integer>
-			<key>Date Modified</key><date>2019-11-01T17:23:30Z</date>
-			<key>Date Added</key><date>2017-10-12T00:31:38Z</date>
+			<key>Date Modified</key><date>2026-12-18T00:51:47Z</date>
+			<key>Date Added</key><date>2017-10-11T23:31:38Z</date>
 			<key>Bit Rate</key><integer>247</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>31</integer>
 			<key>Play Date</key><integer>3880016147</integer>
 			<key>Play Date UTC</key><date>2026-12-13T13:15:47Z</date>
 			<key>Skip Count</key><integer>2</integer>
-			<key>Skip Date</key><date>2022-05-08T10:50:08Z</date>
+			<key>Skip Date</key><date>2022-05-08T09:50:08Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Artwork Count</key><integer>1</integer>
@@ -12624,8 +12624,8 @@
 			<key>Track Number</key><integer>6</integer>
 			<key>Track Count</key><integer>14</integer>
 			<key>Year</key><integer>2019</integer>
-			<key>Date Modified</key><date>2020-01-27T09:31:22Z</date>
-			<key>Date Added</key><date>2020-01-27T09:31:22Z</date>
+			<key>Date Modified</key><date>2020-01-27T08:31:22Z</date>
+			<key>Date Added</key><date>2020-01-27T08:31:22Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
@@ -14670,7 +14670,7 @@
 			<key>Track Count</key><integer>17</integer>
 			<key>Year</key><integer>2006</integer>
 			<key>Date Modified</key><date>2007-10-07T22:43:40Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>205</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>27</integer>
@@ -16322,15 +16322,15 @@
 		<key>hSBcaLW3</key>
 		<dict>
 			<key>Track ID</key><integer>hSBcaLW3</integer>
-			<key>Size</key><integer>1930711</integer>
+			<key>Size</key><integer>1946274</integer>
 			<key>Total Time</key><integer>44280</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>1</integer>
 			<key>Track Count</key><integer>15</integer>
 			<key>Year</key><integer>2005</integer>
-			<key>Date Modified</key><date>2019-11-06T14:16:04Z</date>
-			<key>Date Added</key><date>2019-11-06T14:16:04Z</date>
+			<key>Date Modified</key><date>2019-11-06T13:16:04Z</date>
+			<key>Date Added</key><date>2019-11-06T13:16:04Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>22</integer>
@@ -16610,15 +16610,15 @@
 		<key>T7UzmZkv</key>
 		<dict>
 			<key>Track ID</key><integer>T7UzmZkv</integer>
-			<key>Size</key><integer>10018359</integer>
-			<key>Total Time</key><integer>287403</integer>
+			<key>Size</key><integer>10117818</integer>
+			<key>Total Time</key><integer>287404</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>2</integer>
 			<key>Track Count</key><integer>17</integer>
 			<key>Year</key><integer>2013</integer>
-			<key>Date Modified</key><date>2019-11-06T14:16:07Z</date>
-			<key>Date Added</key><date>2019-11-06T14:16:07Z</date>
+			<key>Date Modified</key><date>2019-11-06T13:16:07Z</date>
+			<key>Date Added</key><date>2019-11-06T13:16:07Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -16754,15 +16754,15 @@
 		<key>OBibjwus</key>
 		<dict>
 			<key>Track ID</key><integer>OBibjwus</integer>
-			<key>Size</key><integer>5370208</integer>
-			<key>Total Time</key><integer>136047</integer>
+			<key>Size</key><integer>5421534</integer>
+			<key>Total Time</key><integer>136048</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>14</integer>
 			<key>Track Count</key><integer>17</integer>
 			<key>Year</key><integer>2013</integer>
-			<key>Date Modified</key><date>2019-11-06T14:16:07Z</date>
-			<key>Date Added</key><date>2019-11-06T14:16:07Z</date>
+			<key>Date Modified</key><date>2019-11-06T13:16:07Z</date>
+			<key>Date Added</key><date>2019-11-06T13:16:07Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -17049,14 +17049,14 @@
 		<dict>
 			<key>Track ID</key><integer>qsrAugEq</integer>
 			<key>Size</key><integer>2885054</integer>
-			<key>Total Time</key><integer>69464</integer>
+			<key>Total Time</key><integer>69465</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>16</integer>
 			<key>Year</key><integer>2025</integer>
-			<key>Date Modified</key><date>2025-11-14T13:26:46Z</date>
-			<key>Date Added</key><date>2025-11-14T13:26:46Z</date>
+			<key>Date Modified</key><date>2025-11-14T12:26:46Z</date>
+			<key>Date Added</key><date>2025-11-14T12:26:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -17154,8 +17154,8 @@
 			<key>Track Number</key><integer>11</integer>
 			<key>Track Count</key><integer>16</integer>
 			<key>Year</key><integer>2025</integer>
-			<key>Date Modified</key><date>2025-11-14T13:26:47Z</date>
-			<key>Date Added</key><date>2025-11-14T13:26:47Z</date>
+			<key>Date Modified</key><date>2025-11-14T12:26:47Z</date>
+			<key>Date Added</key><date>2025-11-14T12:26:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -17287,8 +17287,8 @@
 			<key>Track Number</key><integer>9</integer>
 			<key>Track Count</key><integer>16</integer>
 			<key>Year</key><integer>2025</integer>
-			<key>Date Modified</key><date>2025-11-14T13:26:47Z</date>
-			<key>Date Added</key><date>2025-11-14T13:26:47Z</date>
+			<key>Date Modified</key><date>2025-11-14T12:26:47Z</date>
+			<key>Date Added</key><date>2025-11-14T12:26:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -19524,15 +19524,15 @@
 		<key>fa8zP4cZ</key>
 		<dict>
 			<key>Track ID</key><integer>fa8zP4cZ</integer>
-			<key>Size</key><integer>3668809</integer>
+			<key>Size</key><integer>3691050</integer>
 			<key>Total Time</key><integer>96000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>1</integer>
 			<key>Track Count</key><integer>5</integer>
 			<key>Year</key><integer>2021</integer>
-			<key>Date Modified</key><date>2024-12-21T14:31:36Z</date>
-			<key>Date Added</key><date>2024-12-21T14:31:36Z</date>
+			<key>Date Modified</key><date>2024-12-21T13:31:36Z</date>
+			<key>Date Added</key><date>2024-12-21T13:31:36Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>8</integer>
@@ -19702,15 +19702,15 @@
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>24</integer>
-			<key>Year</key><integer>2011</integer>
-			<key>Date Modified</key><date>2019-12-18T09:25:10Z</date>
-			<key>Date Added</key><date>2019-12-18T09:25:10Z</date>
+			<key>Year</key><integer>2009</integer>
+			<key>Date Modified</key><date>2019-12-18T08:25:10Z</date>
+			<key>Date Added</key><date>2019-12-18T08:25:10Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
 			<key>Play Date</key><integer>3880299143</integer>
 			<key>Play Date UTC</key><date>2026-12-16T19:52:23Z</date>
-			<key>Release Date</key><date>2011-03-04T12:00:00Z</date>
+			<key>Release Date</key><date>2009-05-17T12:00:00Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Artwork Count</key><integer>1</integer>
@@ -20693,8 +20693,8 @@
 			<key>Track Number</key><integer>29</integer>
 			<key>Track Count</key><integer>30</integer>
 			<key>Year</key><integer>2013</integer>
-			<key>Date Modified</key><date>2020-11-03T17:19:50Z</date>
-			<key>Date Added</key><date>2020-11-03T17:19:50Z</date>
+			<key>Date Modified</key><date>2020-11-03T16:19:50Z</date>
+			<key>Date Added</key><date>2020-11-03T16:19:50Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>25</integer>
@@ -21137,15 +21137,15 @@
 			<key>Track Number</key><integer>21</integer>
 			<key>Track Count</key><integer>30</integer>
 			<key>Year</key><integer>2013</integer>
-			<key>Date Modified</key><date>2020-11-03T17:19:50Z</date>
-			<key>Date Added</key><date>2020-11-03T17:19:50Z</date>
+			<key>Date Modified</key><date>2020-11-03T16:19:50Z</date>
+			<key>Date Added</key><date>2020-11-03T16:19:50Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>23</integer>
 			<key>Play Date</key><integer>3880038990</integer>
 			<key>Play Date UTC</key><date>2026-12-13T19:36:30Z</date>
 			<key>Skip Count</key><integer>2</integer>
-			<key>Skip Date</key><date>2023-03-22T12:49:32Z</date>
+			<key>Skip Date</key><date>2023-03-22T11:49:32Z</date>
 			<key>Release Date</key><date>2013-11-09T12:00:00Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
@@ -21349,7 +21349,7 @@
 			<key>Size</key><integer>6114353</integer>
 			<key>Total Time</key><integer>296784</integer>
 			<key>Date Modified</key><date>2014-11-24T18:28:46Z</date>
-			<key>Date Added</key><date>2014-11-26T12:44:50Z</date>
+			<key>Date Added</key><date>2014-11-26T11:44:50Z</date>
 			<key>Bit Rate</key><integer>164</integer>
 			<key>Sample Rate</key><integer>48000</integer>
 			<key>Play Count</key><integer>35</integer>
@@ -22186,14 +22186,14 @@
 			<key>Size</key><integer>5731372</integer>
 			<key>Total Time</key><integer>302160</integer>
 			<key>Date Modified</key><date>2014-11-24T18:31:34Z</date>
-			<key>Date Added</key><date>2014-11-26T12:44:50Z</date>
+			<key>Date Added</key><date>2014-11-26T11:44:50Z</date>
 			<key>Bit Rate</key><integer>151</integer>
 			<key>Sample Rate</key><integer>48000</integer>
 			<key>Play Count</key><integer>36</integer>
 			<key>Play Date</key><integer>3880038251</integer>
 			<key>Play Date UTC</key><date>2026-12-13T19:24:11Z</date>
 			<key>Skip Count</key><integer>1</integer>
-			<key>Skip Date</key><date>2020-05-13T14:52:37Z</date>
+			<key>Skip Date</key><date>2020-05-13T13:52:37Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Persistent ID</key><string>22795BFEEF7FE9CE</string>
@@ -24002,14 +24002,14 @@
 			<key>Total Time</key><integer>420022</integer>
 			<key>Track Number</key><integer>7</integer>
 			<key>Date Modified</key><date>2026-06-08T01:02:38Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>192</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>33</integer>
 			<key>Play Date</key><integer>3880040641</integer>
 			<key>Play Date UTC</key><date>2026-12-13T20:04:01Z</date>
 			<key>Skip Count</key><integer>2</integer>
-			<key>Skip Date</key><date>2023-01-25T15:57:17Z</date>
+			<key>Skip Date</key><date>2023-01-25T14:57:17Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>60</integer>
 			<key>Loved</key><true/>
@@ -24417,8 +24417,8 @@
 			<key>Track Number</key><integer>7</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2019</integer>
-			<key>Date Modified</key><date>2026-02-26T10:20:25Z</date>
-			<key>Date Added</key><date>2026-02-26T10:20:25Z</date>
+			<key>Date Modified</key><date>2026-02-26T09:20:25Z</date>
+			<key>Date Added</key><date>2026-02-26T09:20:25Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -24489,8 +24489,8 @@
 			<key>Track Number</key><integer>9</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2019</integer>
-			<key>Date Modified</key><date>2026-02-26T10:20:25Z</date>
-			<key>Date Added</key><date>2026-02-26T10:20:25Z</date>
+			<key>Date Modified</key><date>2026-02-26T09:20:25Z</date>
+			<key>Date Added</key><date>2026-02-26T09:20:25Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -24622,14 +24622,14 @@
 		<dict>
 			<key>Track ID</key><integer>SdTb1xQI</integer>
 			<key>Size</key><integer>9749659</integer>
-			<key>Total Time</key><integer>276319</integer>
+			<key>Total Time</key><integer>276320</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>3</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2019</integer>
-			<key>Date Modified</key><date>2026-02-26T10:20:25Z</date>
-			<key>Date Added</key><date>2026-02-26T10:20:25Z</date>
+			<key>Date Modified</key><date>2026-02-26T09:20:25Z</date>
+			<key>Date Added</key><date>2026-02-26T09:20:25Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -24658,14 +24658,14 @@
 		<dict>
 			<key>Track ID</key><integer>7w4V7hvc</integer>
 			<key>Size</key><integer>11324185</integer>
-			<key>Total Time</key><integer>312867</integer>
+			<key>Total Time</key><integer>312868</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>1</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2019</integer>
-			<key>Date Modified</key><date>2026-02-26T10:20:24Z</date>
-			<key>Date Added</key><date>2026-02-26T10:20:24Z</date>
+			<key>Date Modified</key><date>2026-02-26T09:20:24Z</date>
+			<key>Date Added</key><date>2026-02-26T09:20:24Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -24699,8 +24699,8 @@
 			<key>Track Number</key><integer>6</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2019</integer>
-			<key>Date Modified</key><date>2026-02-26T10:20:25Z</date>
-			<key>Date Added</key><date>2026-02-26T10:20:25Z</date>
+			<key>Date Modified</key><date>2026-02-26T09:20:25Z</date>
+			<key>Date Added</key><date>2026-02-26T09:20:25Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -25478,14 +25478,14 @@
 		<dict>
 			<key>Track ID</key><integer>2wodOzVz</integer>
 			<key>Size</key><integer>9351770</integer>
-			<key>Total Time</key><integer>258917</integer>
+			<key>Total Time</key><integer>258918</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>11</integer>
 			<key>Year</key><integer>2010</integer>
-			<key>Date Modified</key><date>2020-05-11T12:32:34Z</date>
-			<key>Date Added</key><date>2020-05-11T12:32:34Z</date>
+			<key>Date Modified</key><date>2020-05-11T11:32:34Z</date>
+			<key>Date Added</key><date>2020-05-11T11:32:34Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
@@ -26878,14 +26878,14 @@
 		<dict>
 			<key>Track ID</key><integer>qCTHT7Qh</integer>
 			<key>Size</key><integer>7208273</integer>
-			<key>Total Time</key><integer>191948</integer>
+			<key>Total Time</key><integer>191949</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>15</integer>
 			<key>Year</key><integer>2025</integer>
-			<key>Date Modified</key><date>2025-11-14T13:29:12Z</date>
-			<key>Date Added</key><date>2025-11-14T13:29:12Z</date>
+			<key>Date Modified</key><date>2025-11-14T12:29:12Z</date>
+			<key>Date Added</key><date>2025-11-14T12:29:12Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>4</integer>
@@ -28855,8 +28855,8 @@
 			<key>Track Number</key><integer>3</integer>
 			<key>Track Count</key><integer>17</integer>
 			<key>Year</key><integer>2013</integer>
-			<key>Date Modified</key><date>2025-04-09T08:58:26Z</date>
-			<key>Date Added</key><date>2025-04-09T08:58:26Z</date>
+			<key>Date Modified</key><date>2025-04-09T07:58:26Z</date>
+			<key>Date Added</key><date>2025-04-09T07:58:26Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -28885,15 +28885,15 @@
 		<key>t88BlNDc</key>
 		<dict>
 			<key>Track ID</key><integer>t88BlNDc</integer>
-			<key>Size</key><integer>7337534</integer>
+			<key>Size</key><integer>7337441</integer>
 			<key>Total Time</key><integer>205000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>15</integer>
 			<key>Track Count</key><integer>28</integer>
 			<key>Year</key><integer>2016</integer>
-			<key>Date Modified</key><date>2022-09-01T09:07:46Z</date>
-			<key>Date Added</key><date>2022-09-01T09:07:46Z</date>
+			<key>Date Modified</key><date>2022-09-01T08:07:46Z</date>
+			<key>Date Added</key><date>2022-09-01T08:07:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -29165,15 +29165,15 @@
 		<key>VNDlGJ80</key>
 		<dict>
 			<key>Track ID</key><integer>VNDlGJ80</integer>
-			<key>Size</key><integer>12423071</integer>
+			<key>Size</key><integer>12423136</integer>
 			<key>Total Time</key><integer>353813</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>5</integer>
 			<key>Track Count</key><integer>29</integer>
 			<key>Year</key><integer>2016</integer>
-			<key>Date Modified</key><date>2022-09-01T09:07:46Z</date>
-			<key>Date Added</key><date>2022-09-01T09:07:46Z</date>
+			<key>Date Modified</key><date>2022-09-01T08:07:46Z</date>
+			<key>Date Added</key><date>2022-09-01T08:07:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -33252,12 +33252,12 @@
 		<dict>
 			<key>Track ID</key><integer>zi1quA2L</integer>
 			<key>Size</key><integer>10831234</integer>
-			<key>Total Time</key><integer>264173</integer>
+			<key>Total Time</key><integer>264280</integer>
 			<key>Track Number</key><integer>13</integer>
 			<key>Year</key><integer>2017</integer>
-			<key>Date Modified</key><date>2018-09-10T23:47:56Z</date>
-			<key>Date Added</key><date>2018-04-16T11:01:07Z</date>
-			<key>Bit Rate</key><integer>256</integer>
+			<key>Date Modified</key><date>2018-09-10T22:47:56Z</date>
+			<key>Date Added</key><date>2018-04-16T10:01:07Z</date>
+			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>27</integer>
 			<key>Play Date</key><integer>3880024968</integer>
@@ -35533,14 +35533,14 @@
 		<dict>
 			<key>Track ID</key><integer>UVtdAyuD</integer>
 			<key>Size</key><integer>4799891</integer>
-			<key>Total Time</key><integer>127961</integer>
+			<key>Total Time</key><integer>127962</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>1</integer>
 			<key>Track Count</key><integer>7</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2024-11-19T16:24:25Z</date>
-			<key>Date Added</key><date>2024-11-19T16:24:25Z</date>
+			<key>Date Modified</key><date>2024-11-19T15:24:25Z</date>
+			<key>Date Added</key><date>2024-11-19T15:24:25Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>8</integer>
@@ -35749,14 +35749,14 @@
 		<dict>
 			<key>Track ID</key><integer>IrXR9yUt</integer>
 			<key>Size</key><integer>5126599</integer>
-			<key>Total Time</key><integer>138607</integer>
+			<key>Total Time</key><integer>138608</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>3</integer>
 			<key>Track Count</key><integer>7</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2024-11-19T16:25:07Z</date>
-			<key>Date Added</key><date>2024-11-19T16:25:07Z</date>
+			<key>Date Modified</key><date>2024-11-19T15:25:07Z</date>
+			<key>Date Added</key><date>2024-11-19T15:25:07Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>8</integer>
@@ -35960,7 +35960,7 @@
 			<key>Total Time</key><integer>175066</integer>
 			<key>Track Number</key><integer>4</integer>
 			<key>Date Modified</key><date>2018-02-08T13:40:17Z</date>
-			<key>Date Added</key><date>2018-02-08T16:30:21Z</date>
+			<key>Date Added</key><date>2018-02-08T15:30:21Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>31</integer>
@@ -37075,7 +37075,7 @@
 			<key>Track Number</key><integer>2</integer>
 			<key>Year</key><integer>2008</integer>
 			<key>Date Modified</key><date>2026-06-18T13:55:01Z</date>
-			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T10:46:41Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>38</integer>
@@ -38744,7 +38744,7 @@
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2008</integer>
 			<key>Date Modified</key><date>2019-09-23T06:48:10Z</date>
-			<key>Date Added</key><date>2019-09-23T07:45:22Z</date>
+			<key>Date Added</key><date>2019-09-23T06:45:22Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>25</integer>
@@ -38811,7 +38811,7 @@
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2008</integer>
 			<key>Date Modified</key><date>2019-09-23T06:48:10Z</date>
-			<key>Date Added</key><date>2019-09-23T07:45:22Z</date>
+			<key>Date Added</key><date>2019-09-23T06:45:22Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>27</integer>
@@ -39425,15 +39425,15 @@
 		<key>ELBATr5j</key>
 		<dict>
 			<key>Track ID</key><integer>ELBATr5j</integer>
-			<key>Size</key><integer>7985019</integer>
+			<key>Size</key><integer>7987511</integer>
 			<key>Total Time</key><integer>224000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>8</integer>
 			<key>Track Count</key><integer>11</integer>
 			<key>Year</key><integer>2022</integer>
-			<key>Date Modified</key><date>2022-11-07T11:32:19Z</date>
-			<key>Date Added</key><date>2022-11-07T11:32:19Z</date>
+			<key>Date Modified</key><date>2022-11-07T10:32:19Z</date>
+			<key>Date Added</key><date>2022-11-07T10:32:19Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>22</integer>
@@ -39736,13 +39736,13 @@
 		<dict>
 			<key>Track ID</key><integer>DFTnH6ZB</integer>
 			<key>Size</key><integer>9478144</integer>
-			<key>Total Time</key><integer>236000</integer>
+			<key>Total Time</key><integer>236068</integer>
 			<key>Track Number</key><integer>6</integer>
 			<key>Track Count</key><integer>9</integer>
 			<key>Year</key><integer>2010</integer>
-			<key>Date Modified</key><date>2019-09-23T07:48:47Z</date>
-			<key>Date Added</key><date>2019-09-23T07:45:22Z</date>
-			<key>Bit Rate</key><integer>256</integer>
+			<key>Date Modified</key><date>2019-09-23T06:48:47Z</date>
+			<key>Date Added</key><date>2019-09-23T06:45:22Z</date>
+			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>23</integer>
 			<key>Play Date</key><integer>3880179964</integer>
@@ -41336,14 +41336,14 @@
 			<key>Track Number</key><integer>5</integer>
 			<key>Year</key><integer>2002</integer>
 			<key>Date Modified</key><date>2004-05-10T18:47:37Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>33</integer>
 			<key>Play Date</key><integer>3880299223</integer>
 			<key>Play Date UTC</key><date>2026-12-16T19:53:43Z</date>
 			<key>Skip Count</key><integer>1</integer>
-			<key>Skip Date</key><date>2025-10-07T11:31:16Z</date>
+			<key>Skip Date</key><date>2025-10-07T10:31:16Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Album Rating Computed</key><true/>
@@ -43794,7 +43794,7 @@
 			<key>Track Number</key><integer>9</integer>
 			<key>Year</key><integer>2007</integer>
 			<key>Date Modified</key><date>2009-06-20T09:26:04Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>32</integer>
@@ -43845,7 +43845,7 @@
 			<key>Track Number</key><integer>1</integer>
 			<key>Year</key><integer>2007</integer>
 			<key>Date Modified</key><date>2009-06-20T09:26:05Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
@@ -45370,15 +45370,15 @@
 		<key>rPkYskMA</key>
 		<dict>
 			<key>Track ID</key><integer>rPkYskMA</integer>
-			<key>Size</key><integer>3957210</integer>
-			<key>Total Time</key><integer>107853</integer>
+			<key>Size</key><integer>3995814</integer>
+			<key>Total Time</key><integer>107854</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>3</integer>
 			<key>Track Count</key><integer>24</integer>
 			<key>Year</key><integer>2017</integer>
-			<key>Date Modified</key><date>2021-08-20T11:36:53Z</date>
-			<key>Date Added</key><date>2021-08-20T11:36:53Z</date>
+			<key>Date Modified</key><date>2021-08-20T10:36:53Z</date>
+			<key>Date Added</key><date>2021-08-20T10:36:53Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>23</integer>
@@ -50898,8 +50898,8 @@
 			<key>Track Number</key><integer>8</integer>
 			<key>Track Count</key><integer>9</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2023-08-30T08:11:20Z</date>
-			<key>Date Added</key><date>2023-08-30T08:11:20Z</date>
+			<key>Date Modified</key><date>2023-08-30T07:11:20Z</date>
+			<key>Date Added</key><date>2023-08-30T07:11:20Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>20</integer>
@@ -51637,8 +51637,8 @@
 			<key>Track Number</key><integer>5</integer>
 			<key>Track Count</key><integer>12</integer>
 			<key>Year</key><integer>2022</integer>
-			<key>Date Modified</key><date>2023-08-30T08:34:15Z</date>
-			<key>Date Added</key><date>2023-08-30T08:34:15Z</date>
+			<key>Date Modified</key><date>2023-08-30T07:34:15Z</date>
+			<key>Date Added</key><date>2023-08-30T07:34:15Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -52332,7 +52332,7 @@
 			<key>Track Number</key><integer>1</integer>
 			<key>Year</key><integer>2017</integer>
 			<key>Date Modified</key><date>2021-05-17T05:27:47Z</date>
-			<key>Date Added</key><date>2021-05-17T05:24:48Z</date>
+			<key>Date Added</key><date>2021-05-17T04:24:48Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>48000</integer>
 			<key>Play Count</key><integer>22</integer>
@@ -52912,14 +52912,14 @@
 			<key>Track Number</key><integer>13</integer>
 			<key>Year</key><integer>2002</integer>
 			<key>Date Modified</key><date>2014-11-10T11:19:27Z</date>
-			<key>Date Added</key><date>2014-11-10T12:20:50Z</date>
+			<key>Date Added</key><date>2014-11-10T11:20:50Z</date>
 			<key>Bit Rate</key><integer>1411</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>36</integer>
 			<key>Play Date</key><integer>3880037949</integer>
 			<key>Play Date UTC</key><date>2026-12-13T19:19:09Z</date>
 			<key>Skip Count</key><integer>1</integer>
-			<key>Skip Date</key><date>2019-12-28T10:50:38Z</date>
+			<key>Skip Date</key><date>2019-12-28T09:50:38Z</date>
 			<key>Rating</key><integer>100</integer>
 			<key>Album Rating</key><integer>100</integer>
 			<key>Persistent ID</key><string>66F5D6361A90A18D</string>
@@ -52941,7 +52941,7 @@
 			<key>Track Number</key><integer>16</integer>
 			<key>Year</key><integer>2002</integer>
 			<key>Date Modified</key><date>2014-11-10T11:19:32Z</date>
-			<key>Date Added</key><date>2014-11-10T12:20:50Z</date>
+			<key>Date Added</key><date>2014-11-10T11:20:50Z</date>
 			<key>Bit Rate</key><integer>1411</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>34</integer>
@@ -53243,7 +53243,7 @@
 			<key>Track Number</key><integer>14</integer>
 			<key>Year</key><integer>2002</integer>
 			<key>Date Modified</key><date>2014-11-10T11:19:29Z</date>
-			<key>Date Added</key><date>2014-11-10T12:20:50Z</date>
+			<key>Date Added</key><date>2014-11-10T11:20:50Z</date>
 			<key>Bit Rate</key><integer>1411</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>36</integer>
@@ -53697,14 +53697,14 @@
 			<key>Track Number</key><integer>2</integer>
 			<key>Year</key><integer>2002</integer>
 			<key>Date Modified</key><date>2014-11-10T11:19:40Z</date>
-			<key>Date Added</key><date>2014-11-10T12:21:19Z</date>
+			<key>Date Added</key><date>2014-11-10T11:21:19Z</date>
 			<key>Bit Rate</key><integer>1411</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>36</integer>
 			<key>Play Date</key><integer>3880180461</integer>
 			<key>Play Date UTC</key><date>2026-12-15T10:54:21Z</date>
 			<key>Skip Count</key><integer>3</integer>
-			<key>Skip Date</key><date>2023-02-23T14:28:09Z</date>
+			<key>Skip Date</key><date>2023-02-23T13:28:09Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>100</integer>
 			<key>Persistent ID</key><string>0F7B014C4AEA8AC3</string>
@@ -53726,7 +53726,7 @@
 			<key>Track Number</key><integer>6</integer>
 			<key>Year</key><integer>2002</integer>
 			<key>Date Modified</key><date>2014-11-10T11:19:48Z</date>
-			<key>Date Added</key><date>2014-11-10T12:21:19Z</date>
+			<key>Date Added</key><date>2014-11-10T11:21:19Z</date>
 			<key>Bit Rate</key><integer>1411</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>33</integer>
@@ -57853,14 +57853,14 @@
 		<dict>
 			<key>Track ID</key><integer>9REqyhBc</integer>
 			<key>Size</key><integer>8262729</integer>
-			<key>Total Time</key><integer>240244</integer>
+			<key>Total Time</key><integer>240245</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>1</integer>
 			<key>Track Count</key><integer>19</integer>
 			<key>Year</key><integer>2018</integer>
-			<key>Date Modified</key><date>2024-12-21T14:31:55Z</date>
-			<key>Date Added</key><date>2024-12-21T14:31:55Z</date>
+			<key>Date Modified</key><date>2024-12-21T13:31:55Z</date>
+			<key>Date Added</key><date>2024-12-21T13:31:55Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>8</integer>
@@ -58131,14 +58131,14 @@
 		<dict>
 			<key>Track ID</key><integer>vYZQsCkt</integer>
 			<key>Size</key><integer>4409660</integer>
-			<key>Total Time</key><integer>116747</integer>
+			<key>Total Time</key><integer>116748</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>15</integer>
 			<key>Track Count</key><integer>19</integer>
 			<key>Year</key><integer>2018</integer>
-			<key>Date Modified</key><date>2024-12-21T14:31:55Z</date>
-			<key>Date Added</key><date>2024-12-21T14:31:55Z</date>
+			<key>Date Modified</key><date>2024-12-21T13:31:55Z</date>
+			<key>Date Added</key><date>2024-12-21T13:31:55Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>10</integer>
@@ -60113,15 +60113,15 @@
 		<key>VRwauWRG</key>
 		<dict>
 			<key>Track ID</key><integer>VRwauWRG</integer>
-			<key>Size</key><integer>9143252</integer>
+			<key>Size</key><integer>9143482</integer>
 			<key>Total Time</key><integer>240000</integer>
 			<key>Disc Number</key><integer>4</integer>
 			<key>Disc Count</key><integer>4</integer>
 			<key>Track Number</key><integer>3</integer>
 			<key>Track Count</key><integer>19</integer>
 			<key>Year</key><integer>2017</integer>
-			<key>Date Modified</key><date>2020-03-19T17:11:46Z</date>
-			<key>Date Added</key><date>2020-03-19T17:11:46Z</date>
+			<key>Date Modified</key><date>2020-03-19T16:11:46Z</date>
+			<key>Date Added</key><date>2020-03-19T16:11:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>30</integer>
@@ -66050,22 +66050,22 @@
 		<key>yhLv89UX</key>
 		<dict>
 			<key>Track ID</key><integer>yhLv89UX</integer>
-			<key>Size</key><integer>3520766</integer>
+			<key>Size</key><integer>3553214</integer>
 			<key>Total Time</key><integer>92607</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>5</integer>
 			<key>Track Count</key><integer>21</integer>
 			<key>Year</key><integer>2018</integer>
-			<key>Date Modified</key><date>2019-12-18T11:09:59Z</date>
-			<key>Date Added</key><date>2019-12-18T11:09:59Z</date>
+			<key>Date Modified</key><date>2019-12-18T10:09:59Z</date>
+			<key>Date Added</key><date>2019-12-18T10:09:59Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>25</integer>
 			<key>Play Date</key><integer>3880180232</integer>
 			<key>Play Date UTC</key><date>2026-12-15T10:50:32Z</date>
 			<key>Skip Count</key><integer>1</integer>
-			<key>Skip Date</key><date>2025-08-27T08:47:53Z</date>
+			<key>Skip Date</key><date>2025-08-27T07:47:53Z</date>
 			<key>Release Date</key><date>2018-01-25T12:00:00Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
@@ -66379,8 +66379,8 @@
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>13</integer>
 			<key>Year</key><integer>2019</integer>
-			<key>Date Modified</key><date>2022-03-08T17:22:53Z</date>
-			<key>Date Added</key><date>2022-03-08T17:22:53Z</date>
+			<key>Date Modified</key><date>2022-03-08T16:22:53Z</date>
+			<key>Date Added</key><date>2022-03-08T16:22:53Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -67164,15 +67164,15 @@
 		<key>lcdTqs5O</key>
 		<dict>
 			<key>Track ID</key><integer>lcdTqs5O</integer>
-			<key>Size</key><integer>9490557</integer>
+			<key>Size</key><integer>9577411</integer>
 			<key>Total Time</key><integer>270693</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>27</integer>
 			<key>Track Count</key><integer>41</integer>
 			<key>Year</key><integer>2021</integer>
-			<key>Date Modified</key><date>2022-03-08T17:23:21Z</date>
-			<key>Date Added</key><date>2022-03-08T17:23:21Z</date>
+			<key>Date Modified</key><date>2022-03-08T16:23:21Z</date>
+			<key>Date Added</key><date>2022-03-08T16:23:21Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>20</integer>
@@ -68378,15 +68378,15 @@
 		<key>IUFaBoOZ</key>
 		<dict>
 			<key>Track ID</key><integer>IUFaBoOZ</integer>
-			<key>Size</key><integer>9633131</integer>
-			<key>Total Time</key><integer>254586</integer>
+			<key>Size</key><integer>9633079</integer>
+			<key>Total Time</key><integer>254587</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>47</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2024-11-04T16:27:51Z</date>
-			<key>Date Added</key><date>2024-11-04T16:27:51Z</date>
+			<key>Date Modified</key><date>2024-11-04T15:27:51Z</date>
+			<key>Date Added</key><date>2024-11-04T15:27:51Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -68830,7 +68830,7 @@
 			<key>Track Number</key><integer>15</integer>
 			<key>Year</key><integer>2012</integer>
 			<key>Date Modified</key><date>2026-06-10T17:20:13Z</date>
-			<key>Date Added</key><date>2013-01-20T05:57:54Z</date>
+			<key>Date Added</key><date>2013-01-20T04:57:54Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>26</integer>
@@ -68924,7 +68924,7 @@
 			<key>Track Number</key><integer>9</integer>
 			<key>Year</key><integer>2012</integer>
 			<key>Date Modified</key><date>2026-05-27T11:44:22Z</date>
-			<key>Date Added</key><date>2013-01-20T05:57:54Z</date>
+			<key>Date Added</key><date>2013-01-20T04:57:54Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>33</integer>
@@ -69144,8 +69144,8 @@
 			<key>Track Number</key><integer>24</integer>
 			<key>Track Count</key><integer>27</integer>
 			<key>Year</key><integer>2014</integer>
-			<key>Date Modified</key><date>2020-05-13T15:44:35Z</date>
-			<key>Date Added</key><date>2020-05-13T15:44:35Z</date>
+			<key>Date Modified</key><date>2020-05-13T14:44:35Z</date>
+			<key>Date Added</key><date>2020-05-13T14:44:35Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>25</integer>
@@ -69846,8 +69846,8 @@
 			<key>Track Number</key><integer>15</integer>
 			<key>Track Count</key><integer>27</integer>
 			<key>Year</key><integer>2014</integer>
-			<key>Date Modified</key><date>2020-05-13T15:44:35Z</date>
-			<key>Date Added</key><date>2020-05-13T15:44:35Z</date>
+			<key>Date Modified</key><date>2020-05-13T14:44:35Z</date>
+			<key>Date Added</key><date>2020-05-13T14:44:35Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>26</integer>
@@ -70333,7 +70333,7 @@
 			<key>Total Time</key><integer>264280</integer>
 			<key>Track Number</key><integer>1</integer>
 			<key>Date Modified</key><date>2005-08-06T15:09:02Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>119</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>40</integer>
@@ -75593,7 +75593,7 @@
 			<key>Track Number</key><integer>4</integer>
 			<key>Year</key><integer>2012</integer>
 			<key>Date Modified</key><date>2012-09-15T14:45:20Z</date>
-			<key>Date Added</key><date>2014-05-19T00:54:43Z</date>
+			<key>Date Added</key><date>2014-05-18T23:54:43Z</date>
 			<key>Bit Rate</key><integer>214</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>33</integer>
@@ -76052,7 +76052,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Track Number</key><integer>3</integer>
 			<key>Year</key><integer>2012</integer>
 			<key>Date Modified</key><date>2012-09-15T14:45:18Z</date>
-			<key>Date Added</key><date>2014-05-19T00:54:43Z</date>
+			<key>Date Added</key><date>2014-05-18T23:54:43Z</date>
 			<key>Bit Rate</key><integer>195</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>35</integer>
@@ -77059,8 +77059,8 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Track Number</key><integer>3</integer>
 			<key>Track Count</key><integer>11</integer>
 			<key>Year</key><integer>2014</integer>
-			<key>Date Modified</key><date>2022-10-31T09:48:51Z</date>
-			<key>Date Added</key><date>2022-10-31T09:48:51Z</date>
+			<key>Date Modified</key><date>2022-10-31T08:48:51Z</date>
+			<key>Date Added</key><date>2022-10-31T08:48:51Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -77829,8 +77829,8 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2008</integer>
-			<key>Date Modified</key><date>2022-09-15T13:44:50Z</date>
-			<key>Date Added</key><date>2022-09-15T13:44:50Z</date>
+			<key>Date Modified</key><date>2022-09-15T12:44:50Z</date>
+			<key>Date Added</key><date>2022-09-15T12:44:50Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -78375,14 +78375,14 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Track Number</key><integer>5</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Date Modified</key><date>2026-06-10T17:20:13Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>43</integer>
 			<key>Play Date</key><integer>3880181516</integer>
 			<key>Play Date UTC</key><date>2026-12-15T11:11:56Z</date>
 			<key>Skip Count</key><integer>1</integer>
-			<key>Skip Date</key><date>2021-06-12T16:52:32Z</date>
+			<key>Skip Date</key><date>2021-06-12T15:52:32Z</date>
 			<key>Rating</key><integer>100</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Persistent ID</key><string>00B54515396DD044</string>
@@ -81233,14 +81233,14 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Total Time</key><integer>459154</integer>
 			<key>Track Number</key><integer>9</integer>
 			<key>Date Modified</key><date>2026-06-08T01:02:38Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>128</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>25</integer>
 			<key>Play Date</key><integer>3880040066</integer>
 			<key>Play Date UTC</key><date>2026-12-13T19:54:26Z</date>
 			<key>Skip Count</key><integer>3</integer>
-			<key>Skip Date</key><date>2020-09-18T09:31:56Z</date>
+			<key>Skip Date</key><date>2020-09-18T08:31:56Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Persistent ID</key><string>1B6ADC42B8AE6BEF</string>
@@ -83115,7 +83115,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>asCsDTC4</key>
 		<dict>
 			<key>Track ID</key><integer>asCsDTC4</integer>
-			<key>Size</key><integer>13175998</integer>
+			<key>Size</key><integer>13266462</integer>
 			<key>Total Time</key><integer>371667</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83126,11 +83126,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>5E86BDAF9F4AD00E</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Abora Market of Setessa</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83145,7 +83145,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>6WTcWUwR</key>
 		<dict>
 			<key>Track ID</key><integer>6WTcWUwR</integer>
-			<key>Size</key><integer>13496721</integer>
+			<key>Size</key><integer>13585308</integer>
 			<key>Total Time</key><integer>381000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83156,11 +83156,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>926DE490C4561CA1</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>African City</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83175,7 +83175,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>1Hh2BT9g</key>
 		<dict>
 			<key>Track ID</key><integer>1Hh2BT9g</integer>
-			<key>Size</key><integer>14925262</integer>
+			<key>Size</key><integer>15077902</integer>
 			<key>Total Time</key><integer>434000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83186,11 +83186,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>10C8D103958CEF36</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Arena Crowd</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83205,8 +83205,8 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>VDaBUetD</key>
 		<dict>
 			<key>Track ID</key><integer>VDaBUetD</integer>
-			<key>Size</key><integer>13252076</integer>
-			<key>Total Time</key><integer>385500</integer>
+			<key>Size</key><integer>12766225</integer>
+			<key>Total Time</key><integer>365000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>15</integer>
@@ -83218,11 +83218,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Skip Count</key><integer>1</integer>
 			<key>Skip Date</key><date>2025-04-09T08:05:20Z</date>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>A87C20E5F9B97BC8</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Asian Forest</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83237,7 +83237,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>Hd7hIDUW</key>
 		<dict>
 			<key>Track ID</key><integer>Hd7hIDUW</integer>
-			<key>Size</key><integer>15822828</integer>
+			<key>Size</key><integer>15984277</integer>
 			<key>Total Time</key><integer>462000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83248,11 +83248,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>65D9E39C49F4BAB6</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Dark Secrets</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83267,7 +83267,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>56SJrXsB</key>
 		<dict>
 			<key>Track ID</key><integer>56SJrXsB</integer>
-			<key>Size</key><integer>14582142</integer>
+			<key>Size</key><integer>14727625</integer>
 			<key>Total Time</key><integer>425028</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83278,11 +83278,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>3BD573AE30D1DDB1</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Dungeon of the Dead Three</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83297,8 +83297,8 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>iMb4xFt5</key>
 		<dict>
 			<key>Track ID</key><integer>iMb4xFt5</integer>
-			<key>Size</key><integer>15336864</integer>
-			<key>Total Time</key><integer>447500</integer>
+			<key>Size</key><integer>13022025</integer>
+			<key>Total Time</key><integer>373000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>16</integer>
@@ -83308,11 +83308,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>C88B83E9E753C6C1</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Fantasy Medieval City</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83327,8 +83327,8 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>MVf9kBYV</key>
 		<dict>
 			<key>Track ID</key><integer>MVf9kBYV</integer>
-			<key>Size</key><integer>14055061</integer>
-			<key>Total Time</key><integer>408272</integer>
+			<key>Size</key><integer>13041274</integer>
+			<key>Total Time</key><integer>373000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>23</integer>
@@ -83338,11 +83338,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>9615CCE6958B5037</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Fields of Oreskos</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83357,8 +83357,8 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>KeoCkahN</key>
 		<dict>
 			<key>Track ID</key><integer>KeoCkahN</integer>
-			<key>Size</key><integer>15550492</integer>
-			<key>Total Time</key><integer>454416</integer>
+			<key>Size</key><integer>15681005</integer>
+			<key>Total Time</key><integer>454478</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>7</integer>
@@ -83368,11 +83368,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>90D126D550BE08C6</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Hall of Horrors</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83387,7 +83387,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>GmdTHcPK</key>
 		<dict>
 			<key>Track ID</key><integer>GmdTHcPK</integer>
-			<key>Size</key><integer>16146997</integer>
+			<key>Size</key><integer>16328205</integer>
 			<key>Total Time</key><integer>471922</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83400,11 +83400,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Skip Count</key><integer>1</integer>
 			<key>Skip Date</key><date>2025-04-09T08:06:26Z</date>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>D158DA2CA8F6315B</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Inn Room Nighttime</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83419,7 +83419,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>OiHWgmOc</key>
 		<dict>
 			<key>Track ID</key><integer>OiHWgmOc</integer>
-			<key>Size</key><integer>12608949</integer>
+			<key>Size</key><integer>12702786</integer>
 			<key>Total Time</key><integer>362000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83430,11 +83430,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>633E5026C8BCD0DB</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Losing Sanity</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83449,7 +83449,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>0bE1MSxn</key>
 		<dict>
 			<key>Track ID</key><integer>0bE1MSxn</integer>
-			<key>Size</key><integer>13392511</integer>
+			<key>Size</key><integer>13523499</integer>
 			<key>Total Time</key><integer>390000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83460,11 +83460,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>26EA3461B084B05A</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Nylea's Shrine</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83479,7 +83479,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>rt4APYY7</key>
 		<dict>
 			<key>Track ID</key><integer>rt4APYY7</integer>
-			<key>Size</key><integer>17012940</integer>
+			<key>Size</key><integer>17165125</integer>
 			<key>Total Time</key><integer>434000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83490,11 +83490,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>FD178B58C4569E1D</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Phoberos Badlands</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83509,7 +83509,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>KsBT4fyr</key>
 		<dict>
 			<key>Track ID</key><integer>KsBT4fyr</integer>
-			<key>Size</key><integer>14056679</integer>
+			<key>Size</key><integer>14219713</integer>
 			<key>Total Time</key><integer>408272</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83520,11 +83520,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>50E8E32D0489BE9D</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Siren Sea</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83539,7 +83539,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>uEJYHUQ7</key>
 		<dict>
 			<key>Track ID</key><integer>uEJYHUQ7</integer>
-			<key>Size</key><integer>13773183</integer>
+			<key>Size</key><integer>13969353</integer>
 			<key>Total Time</key><integer>401000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83550,11 +83550,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>12EB50E8A97CB291</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Sky Harbor</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83569,7 +83569,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>kXj6lM8C</key>
 		<dict>
 			<key>Track ID</key><integer>kXj6lM8C</integer>
-			<key>Size</key><integer>16203451</integer>
+			<key>Size</key><integer>16352340</integer>
 			<key>Total Time</key><integer>472000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83580,11 +83580,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>3F734CB7CDC0628E</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Spiders' Cave</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83599,8 +83599,8 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>0NJ5fdA1</key>
 		<dict>
 			<key>Track ID</key><integer>0NJ5fdA1</integer>
-			<key>Size</key><integer>13491555</integer>
-			<key>Total Time</key><integer>377250</integer>
+			<key>Size</key><integer>13426631</integer>
+			<key>Total Time</key><integer>373000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>25</integer>
@@ -83610,11 +83610,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>1B7F0BD7225FF694</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Stagecoach</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83629,7 +83629,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>hAXvVMvt</key>
 		<dict>
 			<key>Track ID</key><integer>hAXvVMvt</integer>
-			<key>Size</key><integer>15751699</integer>
+			<key>Size</key><integer>15913209</integer>
 			<key>Total Time</key><integer>460000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83640,11 +83640,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>5B4BB75384802201</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Steam Train (No Passenger)</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83659,7 +83659,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>hXuPvsKS</key>
 		<dict>
 			<key>Track ID</key><integer>hXuPvsKS</integer>
-			<key>Size</key><integer>15719358</integer>
+			<key>Size</key><integer>15863968</integer>
 			<key>Total Time</key><integer>460000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83672,11 +83672,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Skip Count</key><integer>1</integer>
 			<key>Skip Date</key><date>2025-04-09T08:06:21Z</date>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>A71F9D3F2660CF24</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Steam Train (With Passengers)</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83691,8 +83691,8 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>5VhxLXnv</key>
 		<dict>
 			<key>Track ID</key><integer>5VhxLXnv</integer>
-			<key>Size</key><integer>14676074</integer>
-			<key>Total Time</key><integer>427000</integer>
+			<key>Size</key><integer>14829797</integer>
+			<key>Total Time</key><integer>427076</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>17</integer>
@@ -83702,11 +83702,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>089274C89BDDBBFE</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Steampunk Castle</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83721,7 +83721,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>vIcpMPmW</key>
 		<dict>
 			<key>Track ID</key><integer>vIcpMPmW</integer>
-			<key>Size</key><integer>9047514</integer>
+			<key>Size</key><integer>9134142</integer>
 			<key>Total Time</key><integer>257000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83732,11 +83732,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>0810E2F1FAD2B263</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Temple of the Old One</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83751,7 +83751,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>LDmfaO2j</key>
 		<dict>
 			<key>Track ID</key><integer>LDmfaO2j</integer>
-			<key>Size</key><integer>16039330</integer>
+			<key>Size</key><integer>16201045</integer>
 			<key>Total Time</key><integer>468269</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83762,11 +83762,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>B898886DEE5CD97B</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Volcano Dungeon</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83781,7 +83781,7 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>nHEuBCh0</key>
 		<dict>
 			<key>Track ID</key><integer>nHEuBCh0</integer>
-			<key>Size</key><integer>18311296</integer>
+			<key>Size</key><integer>18427850</integer>
 			<key>Total Time</key><integer>480145</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
@@ -83792,11 +83792,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>8D13984C2B7E0070</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Wild West Tradepost</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83811,8 +83811,8 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>4ARVm4fw</key>
 		<dict>
 			<key>Track ID</key><integer>4ARVm4fw</integer>
-			<key>Size</key><integer>14390828</integer>
-			<key>Total Time</key><integer>418000</integer>
+			<key>Size</key><integer>13013509</integer>
+			<key>Total Time</key><integer>373000</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>18</integer>
@@ -83822,11 +83822,11 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Date Added</key><date>2025-04-09T07:59:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
-			<key>Release Date</key><date>2020-12-24T12:00:00Z</date>
+			<key>Release Date</key><date>2020-12-24T08:00:00Z</date>
 			<key>Artwork Count</key><integer>1</integer>
 			<key>Persistent ID</key><string>13B1D08ABE62F9A4</string>
 			<key>Track Type</key><string>Remote</string>
-			<key>Purchased</key><true/>
+			<key>Apple Music</key><true/>
 			<key>Name</key><string>Wolf Forest</string>
 			<key>Artist</key><string>Michael Ghelfi</string>
 			<key>Album Artist</key><string>Michael Ghelfi</string>
@@ -83987,15 +83987,15 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>3LlSS7EY</key>
 		<dict>
 			<key>Track ID</key><integer>3LlSS7EY</integer>
-			<key>Size</key><integer>5182923</integer>
+			<key>Size</key><integer>5228381</integer>
 			<key>Total Time</key><integer>130455</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>25</integer>
 			<key>Track Count</key><integer>25</integer>
 			<key>Year</key><integer>2011</integer>
-			<key>Date Modified</key><date>2021-03-23T14:09:33Z</date>
-			<key>Date Added</key><date>2021-03-23T14:09:33Z</date>
+			<key>Date Modified</key><date>2021-03-23T13:09:33Z</date>
+			<key>Date Added</key><date>2021-03-23T13:09:33Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>23</integer>
@@ -84239,15 +84239,15 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<key>AAQx9n51</key>
 		<dict>
 			<key>Track ID</key><integer>AAQx9n51</integer>
-			<key>Size</key><integer>2574465</integer>
+			<key>Size</key><integer>2596861</integer>
 			<key>Total Time</key><integer>63946</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>10</integer>
 			<key>Track Count</key><integer>25</integer>
 			<key>Year</key><integer>2011</integer>
-			<key>Date Modified</key><date>2021-03-23T14:09:34Z</date>
-			<key>Date Added</key><date>2021-03-23T14:09:34Z</date>
+			<key>Date Modified</key><date>2021-03-23T13:09:34Z</date>
+			<key>Date Added</key><date>2021-03-23T13:09:34Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>24</integer>
@@ -85080,15 +85080,15 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Track Number</key><integer>13</integer>
 			<key>Track Count</key><integer>31</integer>
 			<key>Year</key><integer>2016</integer>
-			<key>Date Modified</key><date>2021-09-13T13:53:24Z</date>
-			<key>Date Added</key><date>2021-09-13T12:53:24Z</date>
+			<key>Date Modified</key><date>2021-09-13T12:53:24Z</date>
+			<key>Date Added</key><date>2021-09-13T11:53:24Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>26</integer>
 			<key>Play Date</key><integer>3880040221</integer>
 			<key>Play Date UTC</key><date>2026-12-13T19:57:01Z</date>
 			<key>Skip Count</key><integer>1</integer>
-			<key>Skip Date</key><date>2022-08-18T12:56:31Z</date>
+			<key>Skip Date</key><date>2022-08-18T11:56:31Z</date>
 			<key>Release Date</key><date>2016-09-28T12:00:00Z</date>
 			<key>Rating</key><integer>100</integer>
 			<key>Album Rating</key><integer>80</integer>
@@ -88553,12 +88553,12 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<dict>
 			<key>Track ID</key><integer>kkjtq9OD</integer>
 			<key>Size</key><integer>7725583</integer>
-			<key>Total Time</key><integer>317240</integer>
+			<key>Total Time</key><integer>317283</integer>
 			<key>Track Number</key><integer>8</integer>
 			<key>Year</key><integer>2003</integer>
-			<key>Date Modified</key><date>2009-03-05T01:59:38Z</date>
-			<key>Date Added</key><date>2014-07-15T11:08:04Z</date>
-			<key>Bit Rate</key><integer>256</integer>
+			<key>Date Modified</key><date>2009-03-05T00:59:38Z</date>
+			<key>Date Added</key><date>2014-07-15T10:08:04Z</date>
+			<key>Bit Rate</key><integer>194</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>40</integer>
 			<key>Play Date</key><integer>3880037410</integer>
@@ -88896,13 +88896,13 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<dict>
 			<key>Track ID</key><integer>FDZQt2Yl</integer>
 			<key>Size</key><integer>12146126</integer>
-			<key>Total Time</key><integer>303520</integer>
+			<key>Total Time</key><integer>303595</integer>
 			<key>Track Number</key><integer>1</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2011</integer>
-			<key>Date Modified</key><date>2016-11-24T12:28:46Z</date>
-			<key>Date Added</key><date>2016-11-24T12:31:39Z</date>
-			<key>Bit Rate</key><integer>256</integer>
+			<key>Date Modified</key><date>2016-11-24T11:28:46Z</date>
+			<key>Date Added</key><date>2016-11-24T11:31:39Z</date>
+			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
 			<key>Play Date</key><integer>3880042239</integer>
@@ -89875,9 +89875,9 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 			<key>Total Time</key><integer>99933</integer>
 			<key>Track Number</key><integer>6</integer>
 			<key>Year</key><integer>2013</integer>
-			<key>Date Modified</key><date>2016-11-24T01:52:26Z</date>
-			<key>Date Added</key><date>2016-11-24T01:53:16Z</date>
-			<key>Bit Rate</key><integer>256</integer>
+			<key>Date Modified</key><date>2016-11-24T00:52:26Z</date>
+			<key>Date Added</key><date>2016-11-24T00:53:16Z</date>
+			<key>Bit Rate</key><integer>1411</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>34</integer>
 			<key>Play Date</key><integer>3880014238</integer>
@@ -90093,18 +90093,18 @@ Symphony Orchestra conducted by Kirk Trevor</string>
 		<dict>
 			<key>Track ID</key><integer>3EFmcxN7</integer>
 			<key>Size</key><integer>5988395</integer>
-			<key>Total Time</key><integer>240173</integer>
+			<key>Total Time</key><integer>238184</integer>
 			<key>Track Number</key><integer>5</integer>
 			<key>Year</key><integer>2006</integer>
-			<key>Date Modified</key><date>2014-07-15T11:17:32Z</date>
-			<key>Date Added</key><date>2014-07-15T11:21:45Z</date>
-			<key>Bit Rate</key><integer>256</integer>
+			<key>Date Modified</key><date>2014-07-15T10:17:32Z</date>
+			<key>Date Added</key><date>2014-07-15T10:21:45Z</date>
+			<key>Bit Rate</key><integer>200</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>47</integer>
 			<key>Play Date</key><integer>3880271499</integer>
 			<key>Play Date UTC</key><date>2026-12-16T12:11:39Z</date>
 			<key>Skip Count</key><integer>2</integer>
-			<key>Skip Date</key><date>2020-01-10T14:46:58Z</date>
+			<key>Skip Date</key><date>2020-01-10T13:46:58Z</date>
 			<key>Release Date</key><date>2006-03-05T12:00:00Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
@@ -90818,8 +90818,8 @@ http://www.bubaneemusic2.com</string>
 			<key>Track Number</key><integer>8</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2025</integer>
-			<key>Date Modified</key><date>2025-08-27T09:01:39Z</date>
-			<key>Date Added</key><date>2025-08-27T09:01:39Z</date>
+			<key>Date Modified</key><date>2025-08-27T08:01:39Z</date>
+			<key>Date Added</key><date>2025-08-27T08:01:39Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -91290,15 +91290,15 @@ http://www.bubaneemusic2.com</string>
 		<key>GYvKo9i3</key>
 		<dict>
 			<key>Track ID</key><integer>GYvKo9i3</integer>
-			<key>Size</key><integer>3419003</integer>
+			<key>Size</key><integer>3419002</integer>
 			<key>Total Time</key><integer>84276</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>2</integer>
 			<key>Track Count</key><integer>15</integer>
 			<key>Year</key><integer>2025</integer>
-			<key>Date Modified</key><date>2025-09-03T23:06:06Z</date>
-			<key>Date Added</key><date>2025-09-03T23:06:06Z</date>
+			<key>Date Modified</key><date>2025-09-03T22:06:06Z</date>
+			<key>Date Added</key><date>2025-09-03T22:06:06Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -92757,7 +92757,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>3</integer>
 			<key>Year</key><integer>2000</integer>
 			<key>Date Modified</key><date>2026-06-18T13:55:02Z</date>
-			<key>Date Added</key><date>2018-02-18T10:23:15Z</date>
+			<key>Date Added</key><date>2018-02-18T09:23:15Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>23</integer>
@@ -94827,7 +94827,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Total Time</key><integer>289593</integer>
 			<key>Track Number</key><integer>9</integer>
 			<key>Date Modified</key><date>2026-06-08T01:02:38Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>128</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>33</integer>
@@ -95470,7 +95470,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Total Time</key><integer>211461</integer>
 			<key>Track Number</key><integer>7</integer>
 			<key>Date Modified</key><date>2026-06-08T01:02:38Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>128</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>28</integer>
@@ -95863,7 +95863,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Count</key><integer>8</integer>
 			<key>Year</key><integer>2020</integer>
 			<key>Date Modified</key><date>2026-06-18T21:51:04Z</date>
-			<key>Date Added</key><date>2020-03-27T00:06:49Z</date>
+			<key>Date Added</key><date>2020-03-26T23:06:49Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>48000</integer>
 			<key>Play Count</key><integer>26</integer>
@@ -96616,14 +96616,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>1996</integer>
 			<key>Date Modified</key><date>2016-05-24T12:44:57Z</date>
-			<key>Date Added</key><date>2016-05-24T00:45:35Z</date>
+			<key>Date Added</key><date>2016-05-23T23:45:35Z</date>
 			<key>Bit Rate</key><integer>1411</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
 			<key>Play Date</key><integer>3880300463</integer>
 			<key>Play Date UTC</key><date>2026-12-16T20:14:23Z</date>
 			<key>Skip Count</key><integer>2</integer>
-			<key>Skip Date</key><date>2022-09-06T08:17:22Z</date>
+			<key>Skip Date</key><date>2022-09-06T07:17:22Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Persistent ID</key><string>0940AA33E0C00114</string>
@@ -97216,7 +97216,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>9</integer>
 			<key>Year</key><integer>1991</integer>
 			<key>Date Modified</key><date>2026-06-08T01:02:38Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>206</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>34</integer>
@@ -97668,7 +97668,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>6</integer>
 			<key>Year</key><integer>1994</integer>
 			<key>Date Modified</key><date>2026-06-03T22:13:52Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>206</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>36</integer>
@@ -99933,8 +99933,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>5</integer>
 			<key>Year</key><integer>2013</integer>
-			<key>Date Modified</key><date>2021-04-12T13:36:20Z</date>
-			<key>Date Added</key><date>2021-04-12T13:36:20Z</date>
+			<key>Date Modified</key><date>2021-04-12T12:36:20Z</date>
+			<key>Date Added</key><date>2021-04-12T12:36:20Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>26</integer>
@@ -100900,15 +100900,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>THdReVS5</key>
 		<dict>
 			<key>Track ID</key><integer>THdReVS5</integer>
-			<key>Size</key><integer>11963841</integer>
+			<key>Size</key><integer>12079104</integer>
 			<key>Total Time</key><integer>349981</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>21</integer>
 			<key>Track Count</key><integer>23</integer>
 			<key>Year</key><integer>2016</integer>
-			<key>Date Modified</key><date>2020-01-06T11:37:12Z</date>
-			<key>Date Added</key><date>2020-01-06T11:37:12Z</date>
+			<key>Date Modified</key><date>2020-01-06T10:37:12Z</date>
+			<key>Date Added</key><date>2020-01-06T10:37:12Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>30</integer>
@@ -103293,8 +103293,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>26</integer>
 			<key>Track Count</key><integer>66</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2025-04-10T07:31:56Z</date>
-			<key>Date Added</key><date>2025-04-10T07:31:56Z</date>
+			<key>Date Modified</key><date>2025-04-10T06:31:56Z</date>
+			<key>Date Added</key><date>2025-04-10T06:31:56Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>6</integer>
@@ -103849,8 +103849,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>33</integer>
 			<key>Track Count</key><integer>66</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2025-04-10T07:31:56Z</date>
-			<key>Date Added</key><date>2025-04-10T07:31:56Z</date>
+			<key>Date Modified</key><date>2025-04-10T06:31:56Z</date>
+			<key>Date Added</key><date>2025-04-10T06:31:56Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>5</integer>
@@ -104861,8 +104861,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>50</integer>
 			<key>Track Count</key><integer>66</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2025-04-10T07:31:56Z</date>
-			<key>Date Added</key><date>2025-04-10T07:31:56Z</date>
+			<key>Date Modified</key><date>2025-04-10T06:31:56Z</date>
+			<key>Date Added</key><date>2025-04-10T06:31:56Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>6</integer>
@@ -105630,7 +105630,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Total Time</key><integer>186305</integer>
 			<key>Track Number</key><integer>3</integer>
 			<key>Date Modified</key><date>2004-11-14T15:55:10Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>128</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>30</integer>
@@ -106389,15 +106389,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>UdluKf86</key>
 		<dict>
 			<key>Track ID</key><integer>UdluKf86</integer>
-			<key>Size</key><integer>2788527</integer>
+			<key>Size</key><integer>2788425</integer>
 			<key>Total Time</key><integer>70853</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>47</integer>
 			<key>Track Count</key><integer>117</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2025-04-10T07:31:36Z</date>
-			<key>Date Added</key><date>2025-04-10T07:31:36Z</date>
+			<key>Date Modified</key><date>2025-04-10T06:31:36Z</date>
+			<key>Date Added</key><date>2025-04-10T06:31:36Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>6</integer>
@@ -108864,15 +108864,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>75hZqncg</key>
 		<dict>
 			<key>Track ID</key><integer>75hZqncg</integer>
-			<key>Size</key><integer>3564325</integer>
+			<key>Size</key><integer>3564333</integer>
 			<key>Total Time</key><integer>93240</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>19</integer>
 			<key>Track Count</key><integer>117</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2025-04-10T07:31:35Z</date>
-			<key>Date Added</key><date>2025-04-10T07:31:35Z</date>
+			<key>Date Modified</key><date>2025-04-10T06:31:35Z</date>
+			<key>Date Added</key><date>2025-04-10T06:31:35Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>5</integer>
@@ -110382,14 +110382,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<dict>
 			<key>Track ID</key><integer>cT6q3V6j</integer>
 			<key>Size</key><integer>6625703</integer>
-			<key>Total Time</key><integer>184997</integer>
+			<key>Total Time</key><integer>184998</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>21</integer>
 			<key>Track Count</key><integer>30</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2025-04-10T07:33:00Z</date>
-			<key>Date Added</key><date>2025-04-10T07:33:00Z</date>
+			<key>Date Modified</key><date>2025-04-10T06:33:00Z</date>
+			<key>Date Added</key><date>2025-04-10T06:33:00Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -110918,8 +110918,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>14</integer>
 			<key>Track Count</key><integer>30</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2025-04-10T07:33:00Z</date>
-			<key>Date Added</key><date>2025-04-10T07:33:00Z</date>
+			<key>Date Modified</key><date>2025-04-10T06:33:00Z</date>
+			<key>Date Added</key><date>2025-04-10T06:33:00Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -112977,8 +112977,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>6</integer>
 			<key>Track Count</key><integer>9</integer>
 			<key>Year</key><integer>2013</integer>
-			<key>Date Modified</key><date>2020-06-12T10:36:51Z</date>
-			<key>Date Added</key><date>2020-06-12T10:36:51Z</date>
+			<key>Date Modified</key><date>2020-06-12T09:36:51Z</date>
+			<key>Date Added</key><date>2020-06-12T09:36:51Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>22</integer>
@@ -113257,15 +113257,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>lG71Lqxl</key>
 		<dict>
 			<key>Track ID</key><integer>lG71Lqxl</integer>
-			<key>Size</key><integer>10934460</integer>
-			<key>Total Time</key><integer>312906</integer>
+			<key>Size</key><integer>11052961</integer>
+			<key>Total Time</key><integer>312907</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>5</integer>
 			<key>Track Count</key><integer>8</integer>
 			<key>Year</key><integer>2009</integer>
-			<key>Date Modified</key><date>2020-06-12T08:32:06Z</date>
-			<key>Date Added</key><date>2020-06-12T08:32:06Z</date>
+			<key>Date Modified</key><date>2020-06-12T07:32:06Z</date>
+			<key>Date Added</key><date>2020-06-12T07:32:06Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
@@ -113615,14 +113615,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Total Time</key><integer>246230</integer>
 			<key>Track Number</key><integer>1</integer>
 			<key>Date Modified</key><date>2026-05-27T11:44:23Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>204</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>28</integer>
 			<key>Play Date</key><integer>3880023347</integer>
 			<key>Play Date UTC</key><date>2026-12-13T15:15:47Z</date>
 			<key>Skip Count</key><integer>3</integer>
-			<key>Skip Date</key><date>2021-06-08T13:51:24Z</date>
+			<key>Skip Date</key><date>2021-06-08T12:51:24Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>60</integer>
 			<key>Persistent ID</key><string>D813AAA1310E1E30</string>
@@ -113860,7 +113860,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Total Time</key><integer>182439</integer>
 			<key>Year</key><integer>2011</integer>
 			<key>Date Modified</key><date>2012-01-19T16:32:58Z</date>
-			<key>Date Added</key><date>2013-01-20T05:33:30Z</date>
+			<key>Date Added</key><date>2013-01-20T04:33:30Z</date>
 			<key>Bit Rate</key><integer>192</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
@@ -113955,15 +113955,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>Pj89RrUp</key>
 		<dict>
 			<key>Track ID</key><integer>Pj89RrUp</integer>
-			<key>Size</key><integer>10002240</integer>
+			<key>Size</key><integer>10098982</integer>
 			<key>Total Time</key><integer>278735</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>10</integer>
 			<key>Track Count</key><integer>11</integer>
 			<key>Year</key><integer>2018</integer>
-			<key>Date Modified</key><date>2024-12-21T14:32:04Z</date>
-			<key>Date Added</key><date>2024-12-21T14:32:04Z</date>
+			<key>Date Modified</key><date>2024-12-21T13:32:04Z</date>
+			<key>Date Added</key><date>2024-12-21T13:32:04Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>8</integer>
@@ -114836,14 +114836,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Total Time</key><integer>350563</integer>
 			<key>Track Number</key><integer>2</integer>
 			<key>Date Modified</key><date>2021-03-26T13:19:51Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>128</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>37</integer>
 			<key>Play Date</key><integer>3880025318</integer>
 			<key>Play Date UTC</key><date>2026-12-13T15:48:38Z</date>
 			<key>Skip Count</key><integer>4</integer>
-			<key>Skip Date</key><date>2021-03-26T14:09:46Z</date>
+			<key>Skip Date</key><date>2021-03-26T13:09:46Z</date>
 			<key>Rating</key><integer>100</integer>
 			<key>Album Rating</key><integer>100</integer>
 			<key>Album Rating Computed</key><true/>
@@ -119947,7 +119947,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>5</integer>
 			<key>Year</key><integer>2011</integer>
 			<key>Date Modified</key><date>2018-02-01T13:41:18Z</date>
-			<key>Date Added</key><date>2018-02-08T11:37:43Z</date>
+			<key>Date Added</key><date>2018-02-08T10:37:43Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>28</integer>
@@ -120453,14 +120453,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Count</key><integer>8</integer>
 			<key>Year</key><integer>2013</integer>
 			<key>Date Modified</key><date>2026-06-18T13:55:02Z</date>
-			<key>Date Added</key><date>2018-02-08T11:37:43Z</date>
+			<key>Date Added</key><date>2018-02-08T10:37:43Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>32</integer>
 			<key>Play Date</key><integer>3880178122</integer>
 			<key>Play Date UTC</key><date>2026-12-15T10:15:22Z</date>
 			<key>Skip Count</key><integer>2</integer>
-			<key>Skip Date</key><date>2022-12-15T10:11:44Z</date>
+			<key>Skip Date</key><date>2022-12-15T09:11:44Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Artwork Count</key><integer>1</integer>
@@ -121176,8 +121176,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>1</integer>
 			<key>Track Count</key><integer>1</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2024-06-25T13:02:03Z</date>
-			<key>Date Added</key><date>2024-06-25T13:02:03Z</date>
+			<key>Date Modified</key><date>2024-06-25T12:02:03Z</date>
+			<key>Date Added</key><date>2024-06-25T12:02:03Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>15</integer>
@@ -124795,14 +124795,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>14</integer>
 			<key>Year</key><integer>1999</integer>
 			<key>Date Modified</key><date>2015-02-04T15:50:31Z</date>
-			<key>Date Added</key><date>2015-02-04T16:50:37Z</date>
+			<key>Date Added</key><date>2015-02-04T15:50:37Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>40</integer>
 			<key>Play Date</key><integer>3880278732</integer>
 			<key>Play Date UTC</key><date>2026-12-16T14:12:12Z</date>
 			<key>Skip Count</key><integer>7</integer>
-			<key>Skip Date</key><date>2023-03-03T09:47:16Z</date>
+			<key>Skip Date</key><date>2023-03-03T08:47:16Z</date>
 			<key>Rating</key><integer>100</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Artwork Count</key><integer>1</integer>
@@ -126758,8 +126758,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>5</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2022</integer>
-			<key>Date Modified</key><date>2022-09-01T09:53:56Z</date>
-			<key>Date Added</key><date>2022-09-01T09:53:56Z</date>
+			<key>Date Modified</key><date>2022-09-01T08:53:56Z</date>
+			<key>Date Added</key><date>2022-09-01T08:53:56Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -127502,8 +127502,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>8</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2023-03-06T11:01:36Z</date>
-			<key>Date Added</key><date>2023-03-06T11:01:36Z</date>
+			<key>Date Modified</key><date>2023-03-06T10:01:36Z</date>
+			<key>Date Added</key><date>2023-03-06T10:01:36Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>20</integer>
@@ -129144,8 +129144,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2024-09-03T07:28:36Z</date>
-			<key>Date Added</key><date>2024-09-03T07:28:36Z</date>
+			<key>Date Modified</key><date>2024-09-03T06:28:36Z</date>
+			<key>Date Added</key><date>2024-09-03T06:28:36Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>9</integer>
@@ -129347,14 +129347,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<dict>
 			<key>Track ID</key><integer>f4VAJMek</integer>
 			<key>Size</key><integer>6176571</integer>
-			<key>Total Time</key><integer>167526</integer>
+			<key>Total Time</key><integer>167527</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>2</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2024-09-03T07:28:37Z</date>
-			<key>Date Added</key><date>2024-09-03T07:28:37Z</date>
+			<key>Date Modified</key><date>2024-09-03T06:28:37Z</date>
+			<key>Date Added</key><date>2024-09-03T06:28:37Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>9</integer>
@@ -129425,8 +129425,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>3</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2024-09-03T07:28:37Z</date>
-			<key>Date Added</key><date>2024-09-03T07:28:37Z</date>
+			<key>Date Modified</key><date>2024-09-03T06:28:37Z</date>
+			<key>Date Added</key><date>2024-09-03T06:28:37Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>9</integer>
@@ -129491,14 +129491,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<dict>
 			<key>Track ID</key><integer>Dv1Dh8cP</integer>
 			<key>Size</key><integer>5622747</integer>
-			<key>Total Time</key><integer>147428</integer>
+			<key>Total Time</key><integer>147429</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2024-09-03T07:28:37Z</date>
-			<key>Date Added</key><date>2024-09-03T07:28:37Z</date>
+			<key>Date Modified</key><date>2024-09-03T06:28:37Z</date>
+			<key>Date Added</key><date>2024-09-03T06:28:37Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>9</integer>
@@ -130842,8 +130842,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>3</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2021</integer>
-			<key>Date Modified</key><date>2022-04-06T11:17:37Z</date>
-			<key>Date Added</key><date>2022-04-06T11:17:37Z</date>
+			<key>Date Modified</key><date>2022-04-06T10:17:37Z</date>
+			<key>Date Added</key><date>2022-04-06T10:17:37Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>21</integer>
@@ -131484,14 +131484,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<dict>
 			<key>Track ID</key><integer>Bzltvbt2</integer>
 			<key>Size</key><integer>6285395</integer>
-			<key>Total Time</key><integer>175699</integer>
+			<key>Total Time</key><integer>175700</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>8</integer>
 			<key>Track Count</key><integer>10</integer>
 			<key>Year</key><integer>2021</integer>
-			<key>Date Modified</key><date>2022-04-06T11:17:39Z</date>
-			<key>Date Added</key><date>2022-04-06T11:17:39Z</date>
+			<key>Date Modified</key><date>2022-04-06T10:17:39Z</date>
+			<key>Date Added</key><date>2022-04-06T10:17:39Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>22</integer>
@@ -133045,15 +133045,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>NRTIDzr9</key>
 		<dict>
 			<key>Track ID</key><integer>NRTIDzr9</integer>
-			<key>Size</key><integer>8049163</integer>
-			<key>Total Time</key><integer>223386</integer>
+			<key>Size</key><integer>8049139</integer>
+			<key>Total Time</key><integer>223387</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>37</integer>
 			<key>Track Count</key><integer>47</integer>
 			<key>Year</key><integer>2023</integer>
-			<key>Date Modified</key><date>2024-11-04T16:27:52Z</date>
-			<key>Date Added</key><date>2024-11-04T16:27:52Z</date>
+			<key>Date Modified</key><date>2024-11-04T15:27:52Z</date>
+			<key>Date Added</key><date>2024-11-04T15:27:52Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -133526,15 +133526,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>B7eLPd3y</key>
 		<dict>
 			<key>Track ID</key><integer>B7eLPd3y</integer>
-			<key>Size</key><integer>10476146</integer>
-			<key>Total Time</key><integer>278386</integer>
+			<key>Size</key><integer>10476111</integer>
+			<key>Total Time</key><integer>278387</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>21</integer>
 			<key>Track Count</key><integer>33</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2024-11-04T16:29:51Z</date>
-			<key>Date Added</key><date>2024-11-04T16:29:51Z</date>
+			<key>Date Modified</key><date>2024-11-04T15:29:51Z</date>
+			<key>Date Added</key><date>2024-11-04T15:29:51Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -133637,15 +133637,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>ac3fpyWW</key>
 		<dict>
 			<key>Track ID</key><integer>ac3fpyWW</integer>
-			<key>Size</key><integer>8630754</integer>
+			<key>Size</key><integer>8630739</integer>
 			<key>Total Time</key><integer>225213</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>19</integer>
 			<key>Track Count</key><integer>33</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2024-11-04T16:29:51Z</date>
-			<key>Date Added</key><date>2024-11-04T16:29:51Z</date>
+			<key>Date Modified</key><date>2024-11-04T15:29:51Z</date>
+			<key>Date Added</key><date>2024-11-04T15:29:51Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Part Of Gapless Album</key><true/>
@@ -134900,15 +134900,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>cooI1gut</key>
 		<dict>
 			<key>Track ID</key><integer>cooI1gut</integer>
-			<key>Size</key><integer>8718181</integer>
+			<key>Size</key><integer>8803770</integer>
 			<key>Total Time</key><integer>235933</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>8</integer>
 			<key>Track Count</key><integer>11</integer>
 			<key>Year</key><integer>2008</integer>
-			<key>Date Modified</key><date>2020-11-03T17:03:08Z</date>
-			<key>Date Added</key><date>2020-11-03T17:03:08Z</date>
+			<key>Date Modified</key><date>2020-11-03T16:03:08Z</date>
+			<key>Date Added</key><date>2020-11-03T16:03:08Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>22</integer>
@@ -135008,15 +135008,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>9EOvDAja</key>
 		<dict>
 			<key>Track ID</key><integer>9EOvDAja</integer>
-			<key>Size</key><integer>8624183</integer>
+			<key>Size</key><integer>8705697</integer>
 			<key>Total Time</key><integer>230307</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>2</integer>
 			<key>Track Count</key><integer>11</integer>
 			<key>Year</key><integer>2008</integer>
-			<key>Date Modified</key><date>2020-11-03T17:03:08Z</date>
-			<key>Date Added</key><date>2020-11-03T17:03:08Z</date>
+			<key>Date Modified</key><date>2020-11-03T16:03:08Z</date>
+			<key>Date Added</key><date>2020-11-03T16:03:08Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>19</integer>
@@ -135123,8 +135123,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>10</integer>
 			<key>Track Count</key><integer>16</integer>
 			<key>Year</key><integer>2009</integer>
-			<key>Date Modified</key><date>2020-11-05T15:04:20Z</date>
-			<key>Date Added</key><date>2020-11-05T15:04:20Z</date>
+			<key>Date Modified</key><date>2020-11-05T14:04:20Z</date>
+			<key>Date Added</key><date>2020-11-05T14:04:20Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>21</integer>
@@ -135613,8 +135613,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>5</integer>
 			<key>Track Count</key><integer>16</integer>
 			<key>Year</key><integer>2009</integer>
-			<key>Date Modified</key><date>2020-11-05T15:04:20Z</date>
-			<key>Date Added</key><date>2020-11-05T15:04:20Z</date>
+			<key>Date Modified</key><date>2020-11-05T14:04:20Z</date>
+			<key>Date Added</key><date>2020-11-05T14:04:20Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>23</integer>
@@ -135994,14 +135994,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<dict>
 			<key>Track ID</key><integer>0uB2iMqc</integer>
 			<key>Size</key><integer>8319813</integer>
-			<key>Total Time</key><integer>225081</integer>
+			<key>Total Time</key><integer>225082</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>12</integer>
 			<key>Track Count</key><integer>17</integer>
 			<key>Year</key><integer>2012</integer>
-			<key>Date Modified</key><date>2020-11-06T11:45:07Z</date>
-			<key>Date Added</key><date>2020-11-06T11:45:07Z</date>
+			<key>Date Modified</key><date>2020-11-06T10:45:07Z</date>
+			<key>Date Added</key><date>2020-11-06T10:45:07Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>21</integer>
@@ -136204,14 +136204,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<dict>
 			<key>Track ID</key><integer>SUDdjhKu</integer>
 			<key>Size</key><integer>10514543</integer>
-			<key>Total Time</key><integer>306429</integer>
+			<key>Total Time</key><integer>306430</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>2</integer>
 			<key>Track Count</key><integer>14</integer>
 			<key>Year</key><integer>2010</integer>
-			<key>Date Modified</key><date>2020-11-05T16:22:14Z</date>
-			<key>Date Added</key><date>2020-11-05T16:22:14Z</date>
+			<key>Date Modified</key><date>2020-11-05T15:22:14Z</date>
+			<key>Date Added</key><date>2020-11-05T15:22:14Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>24</integer>
@@ -137371,15 +137371,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>K5lrPw4O</key>
 		<dict>
 			<key>Track ID</key><integer>K5lrPw4O</integer>
-			<key>Size</key><integer>3000321</integer>
+			<key>Size</key><integer>3000295</integer>
 			<key>Total Time</key><integer>76615</integer>
 			<key>Disc Number</key><integer>3</integer>
 			<key>Disc Count</key><integer>4</integer>
 			<key>Track Number</key><integer>8</integer>
 			<key>Track Count</key><integer>20</integer>
 			<key>Year</key><integer>2017</integer>
-			<key>Date Modified</key><date>2020-03-19T17:11:46Z</date>
-			<key>Date Added</key><date>2020-03-19T17:11:46Z</date>
+			<key>Date Modified</key><date>2020-03-19T16:11:46Z</date>
+			<key>Date Added</key><date>2020-03-19T16:11:46Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>29</integer>
@@ -137659,15 +137659,15 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<key>PpvS0xpx</key>
 		<dict>
 			<key>Track ID</key><integer>PpvS0xpx</integer>
-			<key>Size</key><integer>2649023</integer>
+			<key>Size</key><integer>2649002</integer>
 			<key>Total Time</key><integer>62352</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>4</integer>
 			<key>Track Number</key><integer>14</integer>
 			<key>Track Count</key><integer>26</integer>
 			<key>Year</key><integer>2017</integer>
-			<key>Date Modified</key><date>2020-03-19T17:11:45Z</date>
-			<key>Date Added</key><date>2020-03-19T17:11:45Z</date>
+			<key>Date Modified</key><date>2020-03-19T16:11:45Z</date>
+			<key>Date Added</key><date>2020-03-19T16:11:45Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>22</integer>
@@ -140572,14 +140572,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Stop Time</key><integer>394000</integer>
 			<key>Track Number</key><integer>12</integer>
 			<key>Date Modified</key><date>2005-06-28T01:27:50Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>128</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>38</integer>
 			<key>Play Date</key><integer>3880039384</integer>
 			<key>Play Date UTC</key><date>2026-12-13T19:43:04Z</date>
 			<key>Skip Count</key><integer>3</integer>
-			<key>Skip Date</key><date>2023-06-09T08:47:05Z</date>
+			<key>Skip Date</key><date>2023-06-09T07:47:05Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>60</integer>
 			<key>Persistent ID</key><string>02DF0FFBF024D3D0</string>
@@ -141142,14 +141142,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Total Time</key><integer>233299</integer>
 			<key>Track Number</key><integer>8</integer>
 			<key>Date Modified</key><date>2005-02-26T12:19:08Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>128</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>36</integer>
 			<key>Play Date</key><integer>3880301530</integer>
 			<key>Play Date UTC</key><date>2026-12-16T20:32:10Z</date>
 			<key>Skip Count</key><integer>3</integer>
-			<key>Skip Date</key><date>2023-03-28T09:38:25Z</date>
+			<key>Skip Date</key><date>2023-03-28T08:38:25Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Album Rating Computed</key><true/>
@@ -141965,14 +141965,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>17</integer>
 			<key>Year</key><integer>1997</integer>
 			<key>Date Modified</key><date>2026-06-03T22:13:52Z</date>
-			<key>Date Added</key><date>2014-05-19T00:39:54Z</date>
+			<key>Date Added</key><date>2014-05-18T23:39:54Z</date>
 			<key>Bit Rate</key><integer>128</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>34</integer>
 			<key>Play Date</key><integer>3880012650</integer>
 			<key>Play Date UTC</key><date>2026-12-13T12:17:30Z</date>
 			<key>Skip Count</key><integer>1</integer>
-			<key>Skip Date</key><date>2023-01-06T10:57:24Z</date>
+			<key>Skip Date</key><date>2023-01-06T09:57:24Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
 			<key>Persistent ID</key><string>C222B4DA12ED6E90</string>
@@ -143653,7 +143653,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Total Time</key><integer>315742</integer>
 			<key>Track Number</key><integer>3</integer>
 			<key>Date Modified</key><date>2026-06-03T22:13:52Z</date>
-			<key>Date Added</key><date>2014-10-07T16:19:54Z</date>
+			<key>Date Added</key><date>2014-10-07T15:19:54Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>31</integer>
@@ -143739,7 +143739,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Total Time</key><integer>483030</integer>
 			<key>Track Number</key><integer>4</integer>
 			<key>Date Modified</key><date>2026-06-18T13:55:01Z</date>
-			<key>Date Added</key><date>2014-10-07T16:19:54Z</date>
+			<key>Date Added</key><date>2014-10-07T15:19:54Z</date>
 			<key>Bit Rate</key><integer>320</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>32</integer>
@@ -143996,14 +143996,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<dict>
 			<key>Track ID</key><integer>EgrGwbKD</integer>
 			<key>Size</key><integer>7255898</integer>
-			<key>Total Time</key><integer>200667</integer>
+			<key>Total Time</key><integer>200668</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>12</integer>
 			<key>Track Count</key><integer>13</integer>
 			<key>Year</key><integer>2020</integer>
-			<key>Date Modified</key><date>2021-10-28T12:11:25Z</date>
-			<key>Date Added</key><date>2021-10-28T12:11:25Z</date>
+			<key>Date Modified</key><date>2021-10-28T11:11:25Z</date>
+			<key>Date Added</key><date>2021-10-28T11:11:25Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>21</integer>
@@ -144906,8 +144906,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>3</integer>
 			<key>Track Count</key><integer>5</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2024-06-25T13:01:40Z</date>
-			<key>Date Added</key><date>2024-06-25T13:01:40Z</date>
+			<key>Date Modified</key><date>2024-06-25T12:01:40Z</date>
+			<key>Date Added</key><date>2024-06-25T12:01:40Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>15</integer>
@@ -147453,7 +147453,7 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Count</key><integer>14</integer>
 			<key>Year</key><integer>2006</integer>
 			<key>Date Modified</key><date>2026-06-08T01:02:38Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>319</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>24</integer>
@@ -147568,14 +147568,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Count</key><integer>14</integer>
 			<key>Year</key><integer>2006</integer>
 			<key>Date Modified</key><date>2026-06-10T23:08:33Z</date>
-			<key>Date Added</key><date>2014-11-26T12:46:41Z</date>
+			<key>Date Added</key><date>2014-11-26T11:46:41Z</date>
 			<key>Bit Rate</key><integer>317</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>31</integer>
 			<key>Play Date</key><integer>3880179041</integer>
 			<key>Play Date UTC</key><date>2026-12-15T10:30:41Z</date>
 			<key>Skip Count</key><integer>4</integer>
-			<key>Skip Date</key><date>2022-03-13T15:28:44Z</date>
+			<key>Skip Date</key><date>2022-03-13T14:28:44Z</date>
 			<key>Release Date</key><date>2006-11-22T12:00:00Z</date>
 			<key>Rating</key><integer>80</integer>
 			<key>Album Rating</key><integer>80</integer>
@@ -157444,8 +157444,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>13</integer>
 			<key>Track Count</key><integer>14</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2025-01-15T10:55:29Z</date>
-			<key>Date Added</key><date>2025-01-15T10:55:29Z</date>
+			<key>Date Modified</key><date>2025-01-15T09:55:29Z</date>
+			<key>Date Added</key><date>2025-01-15T09:55:29Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>7</integer>
@@ -157478,8 +157478,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>4</integer>
 			<key>Track Count</key><integer>14</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2025-01-15T10:55:29Z</date>
-			<key>Date Added</key><date>2025-01-15T10:55:29Z</date>
+			<key>Date Modified</key><date>2025-01-15T09:55:29Z</date>
+			<key>Date Added</key><date>2025-01-15T09:55:29Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>8</integer>
@@ -157784,8 +157784,8 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 			<key>Track Number</key><integer>7</integer>
 			<key>Track Count</key><integer>14</integer>
 			<key>Year</key><integer>2024</integer>
-			<key>Date Modified</key><date>2025-01-15T10:55:29Z</date>
-			<key>Date Added</key><date>2025-01-15T10:55:29Z</date>
+			<key>Date Modified</key><date>2025-01-15T09:55:29Z</date>
+			<key>Date Added</key><date>2025-01-15T09:55:29Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>8</integer>
@@ -159120,14 +159120,14 @@ Parameters: -S --noreplaygain --preset insane - %d</string>
 		<dict>
 			<key>Track ID</key><integer>jR2yQWU1</integer>
 			<key>Size</key><integer>5240045</integer>
-			<key>Total Time</key><integer>142838</integer>
+			<key>Total Time</key><integer>142839</integer>
 			<key>Disc Number</key><integer>1</integer>
 			<key>Disc Count</key><integer>1</integer>
 			<key>Track Number</key><integer>10</integer>
 			<key>Track Count</key><integer>15</integer>
 			<key>Year</key><integer>2008</integer>
-			<key>Date Modified</key><date>2021-12-15T14:33:47Z</date>
-			<key>Date Added</key><date>2021-12-15T14:33:47Z</date>
+			<key>Date Modified</key><date>2021-12-15T13:33:47Z</date>
+			<key>Date Added</key><date>2021-12-15T13:33:47Z</date>
 			<key>Bit Rate</key><integer>256</integer>
 			<key>Sample Rate</key><integer>44100</integer>
 			<key>Play Count</key><integer>20</integer>
